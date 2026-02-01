@@ -1,0 +1,7 @@
+// Fichier : test06.mjava
+public class Main {
+    public static void main(String args[]) {
+        // Erreur de déclaration : lecture d'une variable qui n'est pas définie
+        int i = 1 + j;
+    }
+}

@@ -1,0 +1,11 @@
+abstract class A {
+    public abstract int hello(); 
+
+    public abstract boolean test();
+}
+
+public class Main {
+    public static void main(String args[]) {
+
+    }
+}

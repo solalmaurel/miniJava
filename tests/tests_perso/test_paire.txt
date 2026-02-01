@@ -1,0 +1,22 @@
+/* -*-c-mode-*- */
+main {
+    // Déclaration d'une paire (tuple)
+    <int, int> p = {15, 25};
+
+    // Accès aux éléments de la paire
+    int a = fst p;
+    int b = snd p;
+
+    // Affichage des valeurs initiales
+    print a; // Devrait afficher 15
+    print b; // Devrait afficher 25
+
+    p = {30, 40};
+
+    a = fst p;
+    b = snd p;
+
+    print a; 
+    print b; 
+
+}

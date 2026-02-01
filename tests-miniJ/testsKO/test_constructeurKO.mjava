@@ -1,0 +1,13 @@
+class A {
+    public int hello() {
+        return 1;
+    }
+}
+
+// Erreur car pas de constructeur trouvé dans la classe A
+public class Main {
+    public static void main(String args[]) {
+        A a = new A();
+        print(a.hello());
+    }
+}

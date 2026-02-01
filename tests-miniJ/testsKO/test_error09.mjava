@@ -1,0 +1,9 @@
+class A {
+	public int v;
+}
+
+public class Main {
+	public static void main(String[] args) {
+		print a1.v;  // Erreur: variable 'a1' non déclarée
+	}
+} 

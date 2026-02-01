@@ -1,0 +1,13 @@
+class A {
+	
+    public A() {
+	}
+	
+}
+
+public class Main {
+    public static void main(String args[]) {
+        // Tester le constructeur par défaut
+        A a = new A();
+    }
+}

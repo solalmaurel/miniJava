@@ -1,0 +1,7 @@
+// Fichier : test04.mjava
+public class Main {
+    public static void main(String args[]) {
+        // Erreur de type : appel d'une opération arithmétique sur une valeur entière et une valeur booléenne
+        int i = 1 + true;
+    }
+}

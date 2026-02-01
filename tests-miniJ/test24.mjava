@@ -1,0 +1,10 @@
+// Test 24
+public class Main {
+    public static void main(String[] args) {
+        // Erreur de type : initialisation d'un booléen hors d'un sous-bloc avec un entier.
+        int i = 1;
+        if (true) {
+        }
+        boolean a = i;
+    }
+}

@@ -1,0 +1,11 @@
+// Test 16
+public class Main {
+    public static void main(String[] args) {
+        // Sans erreur : utilisation d'une variable dans une condition.
+        int i = 1;
+        if (i == 1) {
+            i = 3;
+        }
+        print(i);
+    }
+}

@@ -1,0 +1,10 @@
+// Test 25
+public class Main {
+    public static void main(String[] args) {
+        // Erreur de type : affectation d'une valeur booléenne à un entier hors d'un sous-bloc.
+        int i = 1;
+        if (true) {
+        }
+        i = true;
+    }
+}

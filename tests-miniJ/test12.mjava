@@ -1,0 +1,13 @@
+// Test 12
+public class Main {
+    public static void main(String args[]) {
+        // Correct : double déclaration dans deux sous-blocs avec le même type.
+        int i = 1;
+        if (false) {
+            int i = 1;
+        } else {
+            i = 2;
+        }
+        print i;
+    }
+}

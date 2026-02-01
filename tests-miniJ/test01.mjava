@@ -1,0 +1,7 @@
+// Fichier : test01.mjava
+public class Main {
+    public static void main(String args[]) {
+        // Erreur de déclaration : affectation d'une variable qui n'est pas définie
+        i = 1;
+    }
+}

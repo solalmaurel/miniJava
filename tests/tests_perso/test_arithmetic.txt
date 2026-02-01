@@ -1,0 +1,39 @@
+/*
+ * Test de base pour les expressions arithmétiques et logiques
+ */
+main {
+    int a = 5;
+    int b = 3;
+    int c = 0;
+
+    
+    // Test d'expressions arithmétiques
+    c = a + b;        // Addition: c = 8
+    print c;
+    c = a - b;        // Soustraction: c = 2
+    print c;
+    c = a * b;        // Multiplication: c = 15
+    print c;
+    c = a / b;        // Division entière: c = 1
+    print c;
+    c = a % b;        // Modulo: c = 2
+    print c;
+
+    // Test d'expressions avec priorité et parenthèses
+    c = a + b * 2;    // Priorité de la multiplication: c = 11
+    print c;
+    c = (a + b) * 2;  // Parenthèses: c = 16
+    
+    // Test d'expressions logiques
+    boolean d = a > b;
+    d = a == b;       // Égalité: d = 0 (faux)
+    d = a != b;       // Différence: d = 1 (vrai)
+    d = a >= b;       // Supérieur ou égal: d = 1 (vrai)
+    d = a <= b;       // Inférieur ou égal: d = 0 (faux)
+    
+    // Test d'opérateurs logiques
+    d = (a > b) && (a == 5);  // ET logique: d = 1 (vrai)
+    d = (a < b) || (a == 5);  // OU logique: d = 1 (vrai)
+    d = !(a == b);            // NON logique: d = 1 (vrai)
+    print d;
+}

@@ -1,0 +1,27 @@
+class Animal {
+    public void parler() {
+        print "Bonjour !";
+    } 
+}
+
+class Chien extends Animal {
+    public void parler() {
+        print "Ouaf !";
+    }
+}
+
+class Chat extends Animal {
+    public void parler() {
+        print "Miaou !";
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+        Animal a1 = new Chien();
+        Animal a2 = new Chat();
+
+        a1.parler();
+        a2.parler();
+    }
+}

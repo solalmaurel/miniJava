@@ -1,0 +1,8 @@
+// Fichier : test06.mjava
+public class Main {
+    public static void main(String args[]) {
+        // Erreur de type : initialisation d'une variable de type entier avec la valeur d'une variable de type booléen
+        boolean a = true;
+        int i = a;
+    }
+}
